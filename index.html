@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uputstvo za korišćenje Workers Tracking aplikacije</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            color: #212529;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #343a40;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px;
+            line-height: 1.6;
+        }
+        .section {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: #495057;
+            margin-top: 0;
+        }
+        a.button {
+            display: inline-block;
+            padding: 12px 20px;
+            margin-top: 10px;
+            background: #007bff;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        a.button:hover {
+            background: #0056b3;
+        }
+        code {
+            background: #f1f3f5;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+        /* Layout sekcija 1 i 2 */
+        .layout {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .layout .text {
+            flex: 1 1 300px;
+        }
+        .layout .image-box {
+            flex: 0 0 auto;
+        }
+        /* Logo */
+        .logo-img {
+            width: 160px;
+            height: 160px;
+            object-fit: contain;
+            background: white;
+            padding: 10px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        /* Portret */
+        .portrait-img {
+            width: 220px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        /* Desktop */
+        .desktop-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-top: 15px;
+        }
+        @media (max-width: 700px) {
+            .layout {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .logo-img {
+                width: 120px;
+                height: 120px;
+            }
+            .portrait-img {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Uputstvo za korišćenje Workers Tracking aplikacije</h1>
+    </header>
+    <main>
+        <!-- Sekcija 1 -->
+        <div class="section">
+            <div class="layout">
+                <div class="text">
+                    <h2>1. Preuzimanje aplikacije</h2>
+                    <p>Da biste instalirali aplikaciju na Android uređaj, preuzmite APK fajl sa linka ispod:</p>
+                    <a href="checkin.apk" class="button">📥 Preuzmi APK</a>
+                </div>
+                <div class="image-box">
+                    <img src="worker-logo.png" alt="Logo aplikacije" class="logo-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Sekcija 2 -->
+        <div class="section">
+            <div class="layout">
+                <div class="image-box">
+                    <img src="login.jpg" alt="Login ekran" class="portrait-img">
+                </div>
+                <div class="text">
+                    <h2>2. Login ekran</h2>
+                    <p>Nakon instalacije i pokretanja aplikacije, pojaviće se ekran za prijavu.</p>
+                    <p>U prvo polje unesite: <code>workers-tracking</code></p>
+                    <p>U drugo polje unesite: <code>test</code></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sekcija 3 -->
+        <div class="section">
+            <h2>3. Web admin panel</h2>
+            <p>Admin panel možete otvoriti na sledećem linku:</p>
+            <a href="https://workers-tracking.vercel.app" target="_blank" class="button">🌐 Otvori admin panel</a>
+            <p>Kada otvorite panel, videćete samo QR kod. Da biste pristupili listi radnika u meniju sa strane, potrebno je da se ulogujete sa sledećim podacima:</p>
+            <ul>
+                <li><strong>Korisničko ime:</strong> <code>admin</code></li>
+                <li><strong>Lozinka:</strong> <code>1234</code></li>
+            </ul>
+            <img src="admin.png" alt="Admin panel" class="desktop-img">
+        </div>
+    </main>
+</body>
+</html>
